@@ -1,0 +1,28 @@
+Web Application Idea: “AdaQuest – Learn, Earn, and Level Up”
+
+Imagine a platform where every lesson feels like a mission; users progress through structured micro-courses in tech, finance, and digital skills, earning Cardano-based rewards as they demonstrate mastery. It combines gamified learning, verifiable skill achievements, and on-chain proof of progress.
+
+Core Flow
+
+Users enrol in themed learning paths
+Example: “Web Security Basics”, “Intro to Machine Learning”, “Blockchain Fundamentals”.
+
+Lessons are short and interactive
+Video + text + mini challenges.
+
+Completion unlocks XP, badges, and ADA rewards
+Rewards are sent via a Cardano wallet integration; amounts scale with difficulty.
+
+Leaderboard and streak system
+Drives competition and accountability.
+
+Creator mode
+Verified educators can publish lessons and earn a share of platform revenue.
+
+Why it works
+
+Cardano’s low fees make micro-rewards economically viable.
+
+Straightforward architecture: React front-end, Express API, PostgreSQL for relational course data, MongoDB for unstructured lesson content and activity logs.
+
+Easy to extend into NFTs (skill badges) or identity modules later.
